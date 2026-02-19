@@ -20,7 +20,7 @@ It fetches real-time exchange rates from an external API and allows users to con
 
 ## 🌐 Live Demo
 
-(Add your GitHub Pages link here after deployment)
+https://dev-adityap.github.io/currency-convertor/
 
 ## 📌 Author
 
